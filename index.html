@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Студія дизайну інтер'єру - Точний концептуальний дизайн для стильного життя.">
+    <title>Дизайн Інтер'єру | Головна</title>
+    <link class="favicon" rel="icon" type="image/png" href="assets/img/favicon.webp">
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #ffffff;
+            min-width: 180px;
+            box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.1);
+            list-style: none;
+            padding: 10px 0;
+            margin: 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            border-top: 2px solid #cca464;
+        }
+        .dropdown-menu li { width: 100%; }
+        .dropdown-menu li a {
+            display: block;
+            padding: 10px 20px !important;
+            color: #222222 !important;
+            font-size: 13px !important;
+            text-transform: none !important;
+            transition: all 0.2s ease;
+        }
+        .dropdown-menu li a:hover {
+            background-color: #fcf9f2;
+            color: #cca464 !important;
+            padding-left: 25px !important;
+        }
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__top">
+            <div class="container header__top-wrapper">
+                <div class="header__top-contacts">
+                    <span>+380 99 123 45 67</span>
+                    <span class="separator">|</span>
+                    <span>support@interior.ua</span>
+                </div>
+                <div class="header__top-socials">
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://dribbble.com/" target="_blank"><i class="fa-brands fa-dribbble"></i></a>
+                    <a href="https://www.behance.net/" target="_blank"><i class="fa-brands fa-behance"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="header__main">
+            <div class="container header__main-wrapper">
+                <a href="#" class="logo">
+                    <span class="logo-icon"></span>Interior
+                </a>
+                <nav class="nav" id="nav-menu">
+                    <ul class="nav__list">
+                        <li><a href="#" class="active">Головна</a></li>
+                        <li><a href="#">Про нас</a></li>
+                        <li><a href="#">Послуги</a></li>
+                        <li><a href="#">Проєкти</a></li>
+                        <li><a href="#">Сітка блогів</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Контакти</a></li>
+                    </ul>
+                </nav>
+                <button class="burger-btn" id="burger-btn" aria-label="Toggle navigation">
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content container">
+                <h1>Точний концептуальний дизайн<br>для стильного життя</h1>
+                <p>Якщо ви шукаєте ідеальний дизайн для свого дому, ми допоможемо перетворити ваші мрії на реальність. Створюємо унікальні простори, де комфорт зустрічається зі стилем.</p>
+                <a href="#" class="btn">РОЗПОЧАТИ</a>
+            </div>
+        </section>
+
+        <section id="services" class="section-padding">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Що ми пропонуємо нашим клієнтам</h2>
+                    <p>Ми створюємо затишні та екологічні простори для життя.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-box">
+                        <i class="fa-solid fa-house-chimney" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>Дизайн інтер'єру</h3>
+                        <p>Створення унікального та функціонального дизайну, який повністю відображає ваш стиль та потреби.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-layer-group" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>Архітектурний дизайн</h3>
+                        <p>Проєктування надійних та сучасних архітектурних рішень для житлових та комерційних будівель.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-compass-drafting" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>Концептуальний дизайн</h3>
+                        <p>Розробка базової ідеї та візуальної концепції вашого майбутнього простору.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-camera-retro" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>3D Візуалізація</h3>
+                        <p>Високоякісні фотореалістичні 3D-рендери, які допоможуть побачити кожну деталь вашого майбутнього інтер'єру.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-map-location-dot" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>Планування простору</h3>
+                        <p>Створення розумних та ергономічних планувань, що оптимізують кожен квадратний метр.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-wand-magic-sparkles" style="font-size: 24px; color: var(--accent-gold); margin-bottom: 20px;"></i>
+                        <h3>Підбір меблів та декору</h3>
+                        <p>Повна допомога у пошуку ідеальних меблів, освітлення, матеріалів та унікальних предметів декору.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="background-color: var(--bg-light);">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Наші останні роботи приємно здивують вас</h2>
+                    <p>Ми створюємо затишні та екологічні простори для життя.</p>
+                </div>
+                <div class="works-grid">
+                    <div class="work-item"><img src="assets/img/p1.webp" alt="Дизайн планування"></div>
+                    <div class="work-item"><img src="assets/img/p2.webp" alt="Сучасний офіс"></div>
+                    <div class="work-item"><img src="assets/img/p3.webp" alt="Класичні сходи"></div>
+                    <div class="work-item"><img src="assets/img/p4.webp" alt="Розкішна спальня"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding features-section">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Що робить нас унікальними</h2>
+                    <p>Ми створюємо затишні та екологічні простори для життя.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <h3>Експертні фахівці</h3>
+                        <p>Наша команда складається з висококваліфікованих дизайнерів та архітекторів.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <h3>Професійний підхід</h3>
+                        <p>Ми гарантуємо професіоналізм на кожному етапі реалізації вашого проєкту.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>Чудова підтримка</h3>
+                        <p>Завжди на зв'язку, щоб відповісти на всі ваші запитання та допомогти.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-gem"></i>
+                        <h3>Технічні навички</h3>
+                        <p>Використовуємо найсучасніші технології та програми для створення проєктів.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        <h3>Нас рекомендують</h3>
+                        <p>Більшість наших нових клієнтів приходять за рекомендаціями задоволених замовників.</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <h3>Позитивні відгуки</h3>
+                        <p>Пишаємося сотнями успішно реалізованих проєктів та щасливих сімей.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding testimonials-section">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Відгуки наших клієнтів</h2>
+                    <p>Ми створюємо затишні та екологічні простори для життя.</p>
+                </div>
+                <div class="testimonials-page active" id="testimonials-p1">
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar"><img src="assets/img/user1.webp" alt="Mark Alviro Wiens"></div>
+                                <div class="testimonial-info">
+                                    <p class="testimonial-text">Тут ви знайдете найкращих фахівців для створення ідеального інтер'єру вашої мрії. Дуже задоволений результатом!</p>
+                                    <h3 class="testimonial-name">Mark Alviro Wiens</h3>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar"><img src="assets/img/user2.webp" alt="Jane Juliet"></div>
+                                <div class="testimonial-info">
+                                    <p class="testimonial-text">Команда повністю переосмислила наш простір. Робота виконана вчасно та на найвищому рівні.</p>
+                                    <h3 class="testimonial-name">Jane Juliet</h3>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-page" id="testimonials-p2">
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar"><img src="assets/img/user3.webp" alt="John Joe"></div>
+                                <div class="testimonial-info">
+                                    <p class="testimonial-text">Чудовий емоційний дизайн та швидка комунікація! Вони зробили наш офіс не лише затишним, але й дуже практичним.</p>
+                                    <h3 class="testimonial-name">John Joe</h3>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar"><img src="assets/img/user4.webp" alt="Alex Smith"></div>
+                                <div class="testimonial-info">
+                                    <p class="testimonial-text">Настійно рекомендую! Від початкових концептів до фінальних рендерів – усе було зроблено ідеально.</p>
+                                    <h3 class="testimonial-name">Alex Smith</h3>
+                                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-pagination">
+                    <span class="dot active" data-page="1"></span>
+                    <span class="dot" data-page="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Шукаєте якісний та доступний дизайн інтер'єру?</h2>
+                <p>Залиште заявку, і наша команда експертів зв'яжеться з вами найближчим часом для обговорення деталей.</p>
+                <a href="#" class="btn">Замовити консультацію</a>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>Наші поточні виставки та заходи</h2>
+                    <p>Ми створюємо затишні та екологічні простори для життя.</p>
+                </div>
+                <div class="exhibitions-grid">
+                    <div class="exhibition-box">
+                        <div class="exhibition-thumb"><img src="assets/img/e1.webp" alt="Exhibition 1"></div>
+                        <span class="exhibition-meta">14 Лип 2026 | Від Адміна</span>
+                        <h3>Виставка Ретро Дизайну</h3>
+                        <p>Багато людей, що ведуть сучасне активне життя, знаходять спокій у класичних органічних концепціях.</p>
+                    </div>
+                    <div class="exhibition-box">
+                        <div class="exhibition-thumb"><img src="assets/img/e2.webp" alt="Exhibition 2"></div>
+                        <span class="exhibition-meta">18 Сер 2026 | Від Адміна</span>
+                        <h3>Сучасне міське життя</h3>
+                        <p>Дізнайтеся більше про інтеграцію новітніх технологій у стильні цифрові середовища.</p>
+                    </div>
+                    <div class="exhibition-box">
+                        <div class="exhibition-thumb"><img src="assets/img/e3.webp" alt="Exhibition 3"></div>
+                        <span class="exhibition-meta">22 Вер 2026 | Від Адміна</span>
+                        <h3>Фокус на Еко-Архітектуру</h3>
+                        <p>Як тільки ви замислюєтесь про будівництво екологічних споруд, ви розумієте, що природа дає найкращий план.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="brand-section">
+            <div class="container brand-wrapper">
+                <div class="brand-item"><img src="assets/img/b1.webp" alt="Vitra"></div>
+                <div class="brand-item"><img src="assets/img/b2.webp" alt="HAY"></div>
+                <div class="brand-item"><img src="assets/img/b3.webp" alt="BoConcept"></div>
+                <div class="brand-item"><img src="assets/img/b4.webp" alt="Muuto"></div>
+                <div class="brand-item"><img src="assets/img/b5.webp" alt="Knoll"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-box about-box">
+                    <h4>Про нас</h4>
+                    <p>Ми — команда професійних дизайнерів, які перетворюють ваші мрії про ідеальний дім у реальність.</p>
+                    <p class="copyright-text">
+                        Copyright &copy;2026 Всі права захищені | Створено з <i class="fa-solid fa-heart" style="color: #cca464;"></i> 
+                    </p>
+                </div>
+                <div class="footer-box newsletter-box">
+                    <h4>Підписка</h4>
+                    <p>Отримуйте останні новини та тренди дизайну</p>
+                    <form action="#" class="newsletter-form">
+                        <input type="email" placeholder="Ваш Email" required>
+                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+                <div class="footer-box social-box">
+                    <h4>Ми в соцмережах</h4>
+                    <p>Слідкуйте за нами</p>
+                <div class="footer-socials" style="display: flex; gap: 15px;">
+                    <a href="https://www.facebook.com/" target="_blank" style="color: #fff; background: #222; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/" target="_blank" style="color: #fff; background: #222; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://dribbble.com/" target="_blank" style="color: #fff; background: #222; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"><i class="fa-brands fa-dribbble"></i></a>
+                    <a href="https://www.behance.net/" target="_blank" style="color: #fff; background: #222; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"><i class="fa-brands fa-behance"></i></a>
+                </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js?v=2"></script>
+
+</body>
+</html>
